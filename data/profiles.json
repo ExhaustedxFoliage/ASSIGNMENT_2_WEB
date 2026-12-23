@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Murodyan Mansur",
+    "email": "El_mansurio@example.com",
+    "title": "Software Engineering Student",
+    "bio": "I love pizza",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "python"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Korostylev Dimitriy",
+    "email": "El_dimitrio@example.com",
+    "title": "Software Engineer",
+    "bio": "I love coding",
+    "skills": [
+      "C++",
+      "Java",
+      "Go",
+      "Python"
+    ]
+  },
+  {
+    "id": "d00babc7-3085-4d61-9015-ab6d40ed3386",
+    "name": "Alexey",
+    "email": "alex@example.com",
+    "title": "Backend Dev",
+    "bio": "Node & SQL",
+    "skills": [
+      "Express"
+    ]
+  },
+  {
+    "id": "625827c5-0e4d-48a4-b5d7-eb0fdbe4c541",
+    "name": "dsadsada",
+    "email": "alex@example.com",
+    "title": "Backend Dev",
+    "bio": "Node & SQL",
+    "skills": [
+      "Express"
+    ]
+  }
+]
